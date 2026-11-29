@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+# an installed copy or test run inside the repo
+python/
+ffmpeg/
+settings.json
+.update/
+app.previous/
+update-result.json
+# copied in by the build so updates keep "Repair Shortcuts.bat" working
+app/setup.ps1
+dist/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

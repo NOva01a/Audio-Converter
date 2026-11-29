@@ -1,0 +1,13 @@
+# Windows batch files must keep CRLF line endings or cmd.exe can misread them.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+*.py  text eol=lf
+*.md  text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+
+*.ico binary
+*.png binary
+*.ps1 text eol=crlf
+*.vbs text eol=crlf
