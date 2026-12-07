@@ -2,8 +2,10 @@
 
 A small Windows app that converts audio files, and the sound from video files, to MP3 with FFmpeg. CBR or VBR, keeps tags and cover art, drag and drop, dark theme.
 
+## [⬇ Download: go to the Releases page](https://github.com/NOva01a/Audio-Converter/releases)
+
 ## Install
-1. Download **AudioConverter v… .zip** from [Releases](../../releases/latest) and unzip it.
+1. Download **AudioConverter v… .zip** from [Releases](https://github.com/NOva01a/Audio-Converter/releases) and unzip it.
 2. Run **Setup.bat** and pick a folder. It downloads the official Python from python.org, the libraries in `requirements.txt` and FFmpeg, into a portable "AudioConverter" folder. No Python install needed, and it works with Windows Smart App Control on.
 
 ## Updates
